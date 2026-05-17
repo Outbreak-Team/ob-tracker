@@ -2,4 +2,4 @@
 
 Outbreak's Public Tracker for in-scope bugs and features.
 
-- [Outbreak Team](https://outbreak.team/)
+### \- [Outbreak Team](https://outbreak.team/)
